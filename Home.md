@@ -10,7 +10,10 @@ Welcome to the WolframBot wiki!
 
 ### Setting up for Development:
 
-The bot requires a `.env` file that contains several credentials for LINE Messaging API and Wolfram Alpha API, right now it should contain:
+- Follow the instructions [here](https://developers.line.biz/en/docs/messaging-api/getting-started/) to set-up bot channel and get LINE API Key
+- See [this page](http://products.wolframalpha.com/api/) to set-up Wolfram Alpha APPID
+
+The bot requires a `.env` file that contains several credentials for LINE Messaging API and Wolfram Alpha API, the file should contain:
 
  - `CHANNEL_ACCESS_TOKEN=your_LINE_channel_access_token`
  - `CHANNEL_SECRET=your_LINE_channel_secret`

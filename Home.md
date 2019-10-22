@@ -7,3 +7,11 @@ Welcome to the WolframBot wiki!
 - `LineHandler.py` act as the only handler for the LINE Messaging API functions and other stuffs related to it.
 
 - `WolframAPICLient` will fire requests to Wolfram Alpha Full Result API and format the response, so it can be sent to LINE correctly.
+
+### Setting up for Development:
+
+The bot requires a `.env` file that contains several credentials for LINE Messaging API and Wolfram Alpha API, right now it should contain:
+
+ - `CHANNEL_ACCESS_TOKEN=your_LINE_channel_access_token`
+ - `CHANNEL_SECRET=your_LINE_channel_secret`
+ - `WOLFRAM_APP_ID=your_wolfram_API_APPID`
